@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>omkai.dev: Reels Resource Vault &amp; Playbooks</title>
+  <meta name="description" content="Every free AI tool, open-source repo, copy-paste prompt, and Gumroad playbook mentioned in @omkai.dev reels." />
+  <meta name="theme-color" content="#1955cf" />
+
+  <!-- Open Graph / Social Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="omkai.dev: Reels Resource Vault" />
+  <meta property="og:description" content="Grab every free tool, prompt, and paid playbook from my reels in one place." />
+  <meta property="og:image" content="assets/cover-zero-credit-3d.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="omkai.dev: Reels Resource Vault" />
+  <meta name="twitter:description" content="Every free AI tool, prompt, and paid playbook from @omkai.dev reels." />
+  <meta name="twitter:image" content="assets/cover-zero-credit-3d.jpg" />
+
+  <link rel="icon" type="image/jpeg" href="assets/omkai-avatar.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#resources">Skip to resources</a>
+
+  <div class="blueprint-shell">
+    <!-- Top floating sticker row -->
+    <header class="site-header">
+      <div class="header-top-row">
+        <a class="pill-sticker" id="top-handle-pill" href="https://www.instagram.com/omkai.dev/" target="_blank" rel="noopener noreferrer">
+          <span class="pill-icon" aria-hidden="true" data-icon="sparkles-sm"></span>
+          <span id="header-handle">@omkai.dev</span>
+        </a>
+
+        <div class="header-actions">
+          <a class="pill-sticker pill-sticker--yellow" id="top-store-link" href="https://omkaidev.gumroad.com" target="_blank" rel="noopener noreferrer">
+            <span>Gumroad store</span>
+            <span class="pill-icon" aria-hidden="true" data-icon="arrow-up-right-sm"></span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero sticker collage -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-stamp-row">
+          <span class="tag-tape tag-tape--yellow hero-handle-tag" id="hero-handle-tag">@omkai.dev</span>
+          <div class="avatar-stamp">
+            <img id="hero-avatar" src="assets/omkai-avatar.jpg" alt="Omkar (@omkai.dev) illustrated avatar" width="84" height="84" />
+          </div>
+        </div>
+
+        <h1 class="hero-title" id="hero-title">
+          <span class="title-block title-block--red" id="hero-title-top">OMKAI</span>
+          <span class="title-block title-block--white" id="hero-title-bottom">Vault</span>
+        </h1>
+
+        <p class="hero-ribbon">
+          <span class="tag-tape tag-tape--yellow" id="hero-tagline">Claude + AI tools</span>
+        </p>
+
+        <p class="hero-subtitle" id="hero-subtitle">
+          every free tool, prompt, and paid playbook from my reels
+        </p>
+
+        <div class="hero-cta-row">
+          <a class="hero-cta hero-cta--primary" href="#products">
+            <span>Paid playbooks</span>
+            <span class="btn-icon" aria-hidden="true" data-icon="shopping-bag-sm"></span>
+          </a>
+          <a class="hero-cta hero-cta--secondary" href="#resources">
+            <span>Free vault</span>
+            <span class="btn-icon" aria-hidden="true" data-icon="arrow-down-sm"></span>
+          </a>
+        </div>
+      </section>
+    </header>
+
+    <main class="site-main">
+      <!-- Paid Gumroad Playbooks Storefront -->
+      <section class="section" id="products" aria-labelledby="products-heading">
+        <div class="section-head">
+          <h2 class="section-title" id="products-heading">paid playbooks</h2>
+          <span class="count-sticker" id="products-count">2 kits</span>
+        </div>
+
+        <div class="products-grid" id="products-list"></div>
+
+        <a class="store-strip" id="store-strip-link" href="https://omkaidev.gumroad.com" target="_blank" rel="noopener noreferrer">
+          <div class="store-strip-copy">
+            <strong>Full Gumroad store</strong>
+            <span>All instant downloads with regional PPP pricing</span>
+          </div>
+          <span class="action-circle action-circle--yellow" aria-hidden="true" data-icon="arrow-up-right"></span>
+        </a>
+      </section>
+
+      <!-- Free Tools, Repos, Prompts & Playbooks -->
+      <section class="section" id="resources" aria-labelledby="resources-heading">
+        <div class="section-head">
+          <h2 class="section-title" id="resources-heading">the stack</h2>
+          <span class="count-sticker" id="resources-count">0 tools</span>
+        </div>
+
+        <!-- Search + Filter Toolbar -->
+        <div class="toolbar" role="region" aria-label="Search and filter resources">
+          <label class="search-box" for="search-input">
+            <span class="search-icon" aria-hidden="true" data-icon="search"></span>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Search tool, prompt, or reel keyword (e.g. WAN, UNSLOP)"
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <button type="button" class="search-clear" id="search-clear" aria-label="Clear search" hidden>
+              <span aria-hidden="true" data-icon="x-sm"></span>
+            </button>
+          </label>
+
+          <div class="filter-row" id="filter-row" role="group" aria-label="Filter by category">
+            <button type="button" class="filter-chip is-active" data-filter="all">All</button>
+            <button type="button" class="filter-chip" data-filter="guide">Guides</button>
+            <button type="button" class="filter-chip" data-filter="prompt">Prompts</button>
+            <button type="button" class="filter-chip" data-filter="tool">GitHub tools</button>
+            <button type="button" class="filter-chip" data-filter="credits">Free perks</button>
+          </div>
+        </div>
+
+        <div class="stack-list" id="resources-list" aria-live="polite"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-title">No matching resources found</p>
+          <p class="empty-sub">Try a reel keyword like WAN, UNSLOP, MARKDOWN, or clear your filter.</p>
+          <button type="button" class="empty-reset" id="empty-reset">Reset filters</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="social-row" aria-label="Social links">
+        <a class="social-link" id="footer-ig" href="https://www.instagram.com/omkai.dev/" target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true" data-icon="instagram"></span>
+          <span>Instagram</span>
+        </a>
+        <a class="social-link" id="footer-threads" href="https://www.threads.com/@omkai.dev" target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true" data-icon="at-sign"></span>
+          <span>Threads</span>
+        </a>
+        <a class="social-link" id="footer-yt" href="https://www.youtube.com/@omkaidev" target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true" data-icon="youtube"></span>
+          <span>YouTube</span>
+        </a>
+      </div>
+
+      <p class="footer-note">Built for fast mobile browsing from Instagram bio links.</p>
+
+      <div class="footer-manage-row">
+        <button type="button" class="manage-trigger" id="open-manage-btn">
+          <span aria-hidden="true" data-icon="plus-sm"></span>
+          <span>Add or manage resources</span>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Creator Manage Modal (Local Preview + Export Updated resources.js) -->
+  <div class="modal-backdrop" id="manage-modal" role="dialog" aria-modal="true" aria-labelledby="manage-title" hidden>
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="manage-title">Add reel resource</h2>
+          <p class="modal-sub">Preview changes instantly in your browser, then export <code>data/resources.js</code> to publish.</p>
+        </div>
+        <button type="button" class="modal-close" id="close-manage-btn" aria-label="Close manager">
+          <span aria-hidden="true" data-icon="x"></span>
+        </button>
+      </div>
+
+      <form class="manage-form" id="resource-form">
+        <div class="form-grid">
+          <label class="field">
+            <span>Kind</span>
+            <select id="f-kind" required>
+              <option value="link">Free tool / GitHub / guide link</option>
+              <option value="prompt">Copy-paste prompt card</option>
+              <option value="gumroad">Paid Gumroad product</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Category</span>
+            <select id="f-category" required>
+              <option value="tool">GitHub tool</option>
+              <option value="guide">Guide</option>
+              <option value="prompt">Prompt</option>
+              <option value="credits">Free perk</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Title</span>
+          <input id="f-title" type="text" placeholder="e.g. Local AI Video Studio Blueprint" required />
+        </label>
+
+        <label class="field">
+          <span>Description</span>
+          <textarea id="f-desc" rows="2" placeholder="One or two clear lines explaining what the viewer gets." required></textarea>
+        </label>
+
+        <div class="form-grid">
+          <label class="field">
+            <span>Reel keyword / slug</span>
+            <input id="f-keyword" type="text" placeholder="e.g. STUDIO" />
+          </label>
+
+          <label class="field">
+            <span>Corner sticker badge</span>
+            <input id="f-badge" type="text" placeholder="e.g. Free guide, New drop" />
+          </label>
+        </div>
+
+        <div class="form-grid">
+          <label class="field">
+            <span>Primary link (URL or Gumroad link)</span>
+            <input id="f-url" type="url" placeholder="https://omkaidev.gumroad.com/l/..." required />
+          </label>
+
+          <label class="field">
+            <span>Meta footer text</span>
+            <input id="f-meta" type="text" placeholder="e.g. GitHub · MIT or 10-page PDF" />
+          </label>
+        </div>
+
+        <div class="form-grid" id="gumroad-fields" hidden>
+          <label class="field">
+            <span>Launch price</span>
+            <input id="f-price" type="text" placeholder="$5" />
+          </label>
+
+          <label class="field">
+            <span>Original price (optional)</span>
+            <input id="f-old-price" type="text" placeholder="$15" />
+          </label>
+        </div>
+
+        <label class="field" id="prompt-field" hidden>
+          <span>Prompt / command text</span>
+          <textarea id="f-prompt" rows="4" placeholder="Paste the exact prompt or install command..."></textarea>
+        </label>
+
+        <label class="check-field">
+          <input id="f-featured" type="checkbox" />
+          <span>Highlight as a red featured card</span>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-solid btn-solid--red">Add to hub</button>
+          <button type="button" class="btn-outline" id="export-js-btn">Download resources.js</button>
+          <button type="button" class="btn-outline" id="copy-js-btn">Copy JS</button>
+        </div>
+      </form>
+
+      <div class="custom-items-wrap" id="custom-items-wrap" hidden>
+        <div class="custom-items-head">
+          <h3>Added in this browser</h3>
+          <button type="button" class="text-danger-btn" id="clear-custom-btn">Clear local drafts</button>
+        </div>
+        <ul class="custom-items-list" id="custom-items-list"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Live Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <noscript>
+    <p class="noscript-note">
+      Enable JavaScript to browse the searchable resource stack, or visit <a href="https://omkaidev.gumroad.com">omkaidev.gumroad.com</a> directly.
+    </p>
+  </noscript>
+
+  <script src="data/resources.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
