@@ -345,12 +345,24 @@
                   <pre class="prompt-pre">${escapeHtml(item.prompt || "")}</pre>
                 </div>
                 ${
-                  item.url
+                  item.url || item.secondaryUrl
                     ? `<div class="drawer-footer-row">
-                         <a class="drawer-ext-link" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
-                           <span>${escapeHtml(item.urlLabel || "Open source repo")}</span>
-                           ${svgIcon("arrow-up-right-sm", 14)}
-                         </a>
+                         ${
+                           item.url
+                             ? `<a class="drawer-ext-link" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
+                                  <span>${escapeHtml(item.urlLabel || "Open source repo")}</span>
+                                  ${svgIcon("arrow-up-right-sm", 14)}
+                                </a>`
+                             : ""
+                         }
+                         ${
+                           item.secondaryUrl
+                             ? `<a class="drawer-ext-link" href="${escapeHtml(item.secondaryUrl)}" target="_blank" rel="noopener noreferrer">
+                                  <span>${escapeHtml(item.secondaryLabel || "Related link")}</span>
+                                  ${svgIcon("arrow-up-right-sm", 14)}
+                                </a>`
+                             : ""
+                         }
                        </div>`
                     : ""
                 }

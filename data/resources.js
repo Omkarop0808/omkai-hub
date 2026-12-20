@@ -1,7 +1,7 @@
 // =============================================================================
 // omkai.dev — Reels Resource Hub Data
-// Edit this file whenever you drop a new Reel (or use the "Add Resource"
-// button in the footer of the site to preview & export an updated copy).
+// Complete, deduplicated vault of every free resource, prompt, guide, and
+// paid Gumroad product from C:\dev\reel.
 //
 // Card types:
 //   "gumroad"  -> Paid playbook / digital kit linking to Gumroad
@@ -10,7 +10,7 @@
 //   "playbook" -> Expandable card with a swipeable slide preview deck
 //
 // Set `featured: true` to render the card in signature Signal Red.
-// Every `id` also works as a deep link: yoursite.com/#<id>
+// Every `id` (and `keyword`) also works as a deep link: omkaidev.vercel.app/#<id>
 // =============================================================================
 
 window.OMKAI_CONFIG = {
@@ -75,7 +75,7 @@ window.OMKAI_PRODUCTS = [
   },
 ];
 
-// Free Resources, Playbooks, Prompts, and Repos from Reels
+// Free Resources, Playbooks, Prompts, and Repos from Reels (deduplicated)
 window.OMKAI_RESOURCES = [
   {
     id: "autopilot",
@@ -93,7 +93,7 @@ window.OMKAI_RESOURCES = [
     featured: false,
     slides: [
       {
-        eyebrow: "FREE GUIDE · AUTOPILOT STACK",
+        eyebrow: "Free guide · Autopilot stack",
         heading: "How one reel gets built locally",
         accent: "End to end in code",
         body: "Five open-source tools chained inside Claude Code handle research, scripting, local voice, 3D visuals, and export with zero video API credits.",
@@ -101,7 +101,7 @@ window.OMKAI_RESOURCES = [
         footer: "01 / 04",
       },
       {
-        eyebrow: "STEP 01 · RESEARCH & SCRIPT",
+        eyebrow: "Step 01 · Research & script",
         heading: "Start from proof, not guesswork",
         accent: "Hook + beat sheet",
         body: "Break down a reference frame by frame, verify fresh facts against official docs, and cut dead air before a single frame renders.",
@@ -109,7 +109,7 @@ window.OMKAI_RESOURCES = [
         footer: "02 / 04",
       },
       {
-        eyebrow: "STEP 02 · VOICE & CAPTIONS",
+        eyebrow: "Step 02 · Voice & captions",
         heading: "Voice timing drives every cut",
         accent: "Millisecond lock",
         body: "Generate local narration, align every spoken word, synthesize punchy SFX in code, and master the mix to -14 LUFS for Instagram.",
@@ -117,7 +117,7 @@ window.OMKAI_RESOURCES = [
         footer: "03 / 04",
       },
       {
-        eyebrow: "STEP 03 · 3D RENDER & QA",
+        eyebrow: "Step 03 · 3D render & QA",
         heading: "Audit snapshots before exporting",
         accent: "Zero wasted renders",
         body: "Check contrast, safe zones, and transitions on a contact sheet first, then render deterministic frames straight to MP4.",
@@ -149,7 +149,7 @@ window.OMKAI_RESOURCES = [
     badge: "Copy prompt",
     title: "OpenUltron 1-Paste Setup Prompt",
     description:
-      "Paste this into Claude Code or Antigravity to install OpenUltron with local Ollama fallback and voice ID.",
+      "Paste this into Claude Code or Antigravity to install OpenUltron (built on Stanford's OpenJarvis) with local Ollama fallback and voice ID.",
     meta: "Tap to see the prompt",
     prompt: `Set up OpenUltron (https://github.com/codeWithNitish01/OpenUltron) on this machine. First read docs/getting-started/voice-assistant.md inside the repo and follow every step cleanly without skipping checks:
 1. Verify/install Python 3.11-3.13, uv, Node.js 22+, and Ollama.
@@ -159,7 +159,34 @@ window.OMKAI_RESOURCES = [
 5. Keep everything bound to 127.0.0.1 only, start Ultron, and walk me through Local Voice ID so it responds to my voice. Tell me in one line per step as you go.`,
     url: "https://github.com/codeWithNitish01/OpenUltron",
     urlLabel: "OpenUltron on GitHub",
+    secondaryUrl: "https://github.com/open-jarvis/OpenJarvis",
+    secondaryLabel: "Upstream OpenJarvis",
     featured: true,
+  },
+  {
+    id: "claude-32-repos",
+    keyword: "REPOKIT",
+    category: "prompt",
+    type: "prompt",
+    icon: "layers",
+    badge: "32 repos",
+    title: "32 Claude Code GitHub Repos",
+    description:
+      "The full curated directory from the 32-repos carousel across memory, tokens, skills, design, tools, planning, and control.",
+    meta: "Tap to copy all 32 repos",
+    prompt: `Add https://github.com/ before each repo:
+
+Memory: thedotmack/claude-mem, gastownhall/beads, upstash/context7, Graphify-Labs/graphify
+Tokens: JuliusBrussee/caveman, rtk-ai/rtk, headroomlabs-ai/headroom, yamadashy/repomix
+Skills: obra/superpowers, mattpocock/skills, anthropics/skills, multica-ai/andrej-karpathy-skills
+Design: nextlevelbuilder/ui-ux-pro-max-skill, Leonxlnx/taste-skill
+Tools: microsoft/playwright-mcp, github/github-mcp-server, oraios/serena, firecrawl/firecrawl
+Plan: OthmanAdi/planning-with-files, BloopAI/vibe-kanban, garrytan/gstack, DietrichGebert/ponytail
+Control: jarrodwatts/claude-hud, farion1231/cc-switch, musistudio/claude-code-router, affaan-m/ECC
+Collections: anthropics/claude-plugins-official, wshobson/agents, hesreallyhim/awesome-claude-code, punkpeye/awesome-mcp-servers, ComposioHQ/awesome-claude-skills, x1xhlol/system-prompts-and-models-of-ai-tools`,
+    url: "https://github.com/hesreallyhim/awesome-claude-code",
+    urlLabel: "Awesome Claude Code",
+    featured: false,
   },
   {
     id: "unslop",
@@ -182,6 +209,249 @@ claude plugin install unslop@heydamir
 /unslop <paste-your-url-or-local-app>`,
     url: "https://github.com/heydamir/unslop",
     urlLabel: "heydamir/unslop",
+    featured: false,
+  },
+  {
+    id: "design-skills-stack",
+    keyword: "DESIGN",
+    category: "prompt",
+    type: "prompt",
+    icon: "palette",
+    badge: "4-skill stack",
+    title: "UI UX Pro Max + Frontend Design Stack",
+    description:
+      "All 4 design skills from the redesign reel plus Anthropic's frontend-design skill in one copy-paste list.",
+    meta: "Tap for all 5 repos",
+    prompt: `1. UI UX Pro Max: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+2. Hallmark: https://github.com/Nutlope/hallmark
+3. Impeccable: https://github.com/pbakaus/impeccable
+4. Unslop: https://github.com/heydamir/unslop
+5. Bonus (Anthropic Skills): https://github.com/anthropics/skills`,
+    url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    urlLabel: "UI UX Pro Max",
+    secondaryUrl: "https://github.com/pbakaus/impeccable",
+    secondaryLabel: "Impeccable",
+    featured: false,
+  },
+  {
+    id: "claude-5-plugins",
+    keyword: "PLUGKIT",
+    category: "prompt",
+    type: "prompt",
+    icon: "sliders",
+    badge: "5 plugins",
+    title: "5 Claude Code Plugins + Install Commands",
+    description:
+      "Claude Mem, Context7, Anthropic Setup, Google Elephant-Goldfish, and 21st.dev MCP with exact setup lines.",
+    meta: "Tap for install commands",
+    prompt: `1) Claude Mem (memory): https://github.com/thedotmack/claude-mem
+/plugin marketplace add thedotmack/claude-mem
+/plugin install claude-mem
+
+2) Context7 (latest docs): https://github.com/upstash/context7
+npx ctx7 setup --claude
+
+3) Claude Code Setup (Anthropic official): https://github.com/anthropics/claude-plugins-official
+/plugin install claude-code-setup@claude-plugins-official
+
+4) Elephant-Goldfish (Google): https://github.com/google/elephant-goldfish-model
+claude plugin marketplace add google/elephant-goldfish-model
+claude plugin install egm@egm
+
+5) 21st.dev (12,000+ UI components): https://21st.dev/mcp
+npx @21st-dev/cli@latest init --client claude`,
+    url: "https://github.com/thedotmack/claude-mem",
+    urlLabel: "Claude Mem",
+    secondaryUrl: "https://21st.dev/mcp",
+    secondaryLabel: "21st.dev MCP",
+    featured: false,
+  },
+  {
+    id: "skills5",
+    keyword: "SKILLPACK",
+    category: "prompt",
+    type: "prompt",
+    icon: "briefcase",
+    badge: "5 skills",
+    title: "5 Essential Claude Skills Pack",
+    description:
+      "Founder Skill, Napkin, Ponytail, Claude Mem, and Awesome Design MD (83 site DESIGN.md files).",
+    meta: "Tap for install commands",
+    prompt: `1) Founder Skill (AI board): https://github.com/Jakeschincariol/founder-skill
+/plugin marketplace add Jakeschincariol/founder-skill
+/plugin install founder-skill@founder-skill
+
+2) Napkin (mistake notebook): https://github.com/blader/napkin
+git clone https://github.com/blader/napkin.git ~/.claude/skills/napkin
+
+3) Ponytail (less code): https://github.com/DietrichGebert/ponytail
+/plugin marketplace add DietrichGebert/ponytail
+/plugin install ponytail@ponytail
+
+4) Claude Mem (memory across chats): https://github.com/thedotmack/claude-mem
+npx claude-mem install
+
+5) Awesome Design MD (83 DESIGN.md files): https://github.com/VoltAgent/awesome-design-md`,
+    url: "https://github.com/VoltAgent/awesome-design-md",
+    urlLabel: "Awesome Design MD",
+    secondaryUrl: "https://github.com/Jakeschincariol/founder-skill",
+    secondaryLabel: "Founder Skill",
+    featured: false,
+  },
+  {
+    id: "free-tokens-skills",
+    keyword: "TOKENSTACK",
+    category: "prompt",
+    type: "prompt",
+    icon: "cpu",
+    badge: "5 tools",
+    title: "5 Free-Model & Token-Saving Tools",
+    description:
+      "OmniRoute, FreeLLMAPI, Ponytail, Graphify, and Addy Osmani's Agent Skills with verified setup commands.",
+    meta: "Tap for setup commands",
+    prompt: `1) OmniRoute (free AI gateway): https://github.com/cheaper-inference/OmniRoute
+
+2) FreeLLMAPI (unified free tiers, Node 20+): https://github.com/tashfeenahmed/freellmapi
+
+3) Ponytail (write only needed code): https://github.com/DietrichGebert/ponytail
+/plugin marketplace add DietrichGebert/ponytail
+/plugin install ponytail@ponytail
+
+4) Graphify (codebase knowledge graph): https://github.com/Graphify-Labs/graphify
+uv tool install graphifyy && graphify install
+
+5) Agent Skills by Addy Osmani: https://github.com/addyosmani/agent-skills
+npx skills add addyosmani/agent-skills`,
+    url: "https://github.com/tashfeenahmed/freellmapi",
+    urlLabel: "FreeLLMAPI",
+    secondaryUrl: "https://github.com/Graphify-Labs/graphify",
+    secondaryLabel: "Graphify",
+    featured: false,
+  },
+  {
+    id: "prompt-master",
+    keyword: "PROMPTKIT",
+    category: "prompt",
+    type: "prompt",
+    icon: "file-text",
+    badge: "Claude skill",
+    title: "Prompt Master Skill",
+    description:
+      "Uploadable Claude skill that writes stronger, tool-specific prompts using /prompt-master.",
+    meta: "nidhinjs · GitHub",
+    prompt: `Repo: https://github.com/nidhinjs/prompt-master
+
+Install in Claude (web or desktop):
+1) On GitHub tap Code > Download ZIP
+2) Open Customize > Skills > + > Create skill > Upload a skill and pick the ZIP
+3) Switch it on (needs Code execution enabled in Settings > Capabilities)
+4) Use it by typing: /prompt-master <what you need and which tool>`,
+    url: "https://github.com/nidhinjs/prompt-master",
+    urlLabel: "nidhinjs/prompt-master",
+    featured: false,
+  },
+  {
+    id: "base-memory",
+    keyword: "BASEMODE",
+    category: "prompt",
+    type: "prompt",
+    icon: "hard-drive",
+    badge: "Memory layer",
+    title: "base Memory Layer for Claude Code",
+    description:
+      "Stop re-explaining your project in every new chat. One-line Windows & macOS/Linux installers.",
+    meta: "ChristopherKahler · GitHub",
+    prompt: `# Windows (PowerShell):
+irm https://raw.githubusercontent.com/ChristopherKahler/base/main/install.ps1 | iex
+
+# Mac / Linux:
+curl -fsSL https://raw.githubusercontent.com/ChristopherKahler/base/main/install.sh | sh
+
+# Inside your project:
+cd my-project
+base scaffold`,
+    url: "https://github.com/ChristopherKahler/base",
+    urlLabel: "ChristopherKahler/base",
+    featured: false,
+  },
+  {
+    id: "claude-advisor",
+    keyword: "ADVISOR",
+    category: "prompt",
+    type: "prompt",
+    icon: "sparkles",
+    badge: "Claude tip",
+    title: "Claude Code /advisor Setup",
+    description:
+      "Run a cheaper main model like Sonnet and consult Opus only when planning or stuck on hard calls.",
+    meta: "Official docs + skill",
+    prompt: `# Inside Claude Code:
+/model sonnet
+/advisor opus
+
+# Before a big change, type:
+"consult the advisor before you continue"
+
+# Turn it off anytime:
+/advisor off`,
+    url: "https://code.claude.com/docs/en/advisor",
+    urlLabel: "Official /advisor docs",
+    secondaryUrl: "https://github.com/aivsomkar/advisor-strategy-skill",
+    secondaryLabel: "Cursor / Gemini CLI skill",
+    featured: false,
+  },
+  {
+    id: "claude-edits",
+    keyword: "EDIT",
+    category: "prompt",
+    type: "prompt",
+    icon: "clapperboard",
+    badge: "3 prompts",
+    title: "Instagram Edits + Claude Code Prompts",
+    description:
+      "Connect free Edits for Mac (Apple silicon) to Claude Code for automated rough cuts and captions.",
+    meta: "Tap for all 3 prompts",
+    prompt: `Setup:
+1. Download Edits for Mac at https://edits.instagram.com (Apple silicon M1+)
+2. Settings > Automation > Enable Automation Server
+3. Copy the Claude Code command under Connect an AI client and run it in Terminal.
+
+Prompt 1 (Talking head):
+"Open interview.mp4 from Downloads. Cut every pause over 0.5 seconds, keep it under 45 seconds, add bold white captions, two words at a time."
+
+Prompt 2 (Clean-up):
+"Open tutorial.mp4. Remove filler words like um and uh and any repeated takes. Don't change anything else."
+
+Prompt 3 (Captions only):
+"Open reel.mp4. Don't cut anything. Add bold white captions, two words at a time, in the lower third."`,
+    url: "https://edits.instagram.com",
+    urlLabel: "Download Edits for Mac",
+    featured: false,
+  },
+  {
+    id: "antigravity-models",
+    keyword: "MODELMAP",
+    category: "prompt",
+    type: "prompt",
+    icon: "book-open",
+    badge: "Workflow map",
+    title: "Google Antigravity Model Map",
+    description:
+      "Which Antigravity model to pick for every step of a build or hackathon, from idea to final diff review.",
+    meta: "antigravity.google · Docs",
+    prompt: `HACKATHON FLOW IN ANTIGRAVITY:
+1. Idea + research: Hydrogen (Medium)
+2. Architecture, DB, agent design: Argon once — save as plan.md
+3. Build features: Orchestrator, or Hydrogen (High)
+4. UI tweaks: Hydrogen (Low)
+5. Simple bug: Hydrogen (Low/Medium)
+6. Stuck 20+ min: Argon, for that bug only
+7. Tests: Hydrogen
+8. Final review: Argon (Carbon on Ultra) reads the diff
+
+Tip: plan outside the agent and give small, scoped tasks to stretch weekly quota.`,
+    url: "https://antigravity.google/docs/models",
+    urlLabel: "Antigravity model docs",
     featured: false,
   },
   {
@@ -298,6 +568,54 @@ for f in *.pdf *.docx *.xlsx *.pptx; do markitdown "$f" -o "\${f%.*}.md"; done`,
     featured: false,
   },
   {
+    id: "free-ai-tokens",
+    keyword: "TOKENS",
+    category: "credits",
+    type: "prompt",
+    icon: "gift",
+    badge: "3 free APIs",
+    title: "3 Free Daily AI Token API Sites",
+    description:
+      "One AI API Key, Inferway, and Malibu AI from the free daily tokens reel. Tap to copy all 3 links.",
+    meta: "Tap to see all 3 URLs",
+    prompt: `1. One AI API Key (free daily tokens):
+https://oneaiapikey.com
+
+2. Inferway (zero-retention API, free daily quota):
+https://inferway.ai
+
+3. Malibu AI (free daily quota, no card required):
+https://malibu.tech
+
+Check each site's current daily limits and terms before using in production.`,
+    url: "https://oneaiapikey.com",
+    urlLabel: "One AI API Key",
+    secondaryUrl: "https://inferway.ai",
+    secondaryLabel: "Inferway",
+    featured: false,
+  },
+  {
+    id: "freemodel-hindi",
+    keyword: "FREEDESK",
+    category: "credits",
+    type: "prompt",
+    icon: "router",
+    badge: "Claude Desktop",
+    title: "FreeModel + Claude Desktop Setup",
+    description:
+      "Connect FreeModel's third-party inference endpoint inside Claude Desktop Developer Mode in 30 seconds.",
+    meta: "freemodel.in · Setup steps",
+    prompt: `1. Create a free account at https://freemodel.in and complete the one-time Telegram verification
+2. Copy your API key (starts with fm_)
+3. Open Claude Desktop > Help > Troubleshooting > Enable Developer Mode
+4. Go to Developer > Configure Third-Party Inference
+5. Base URL: https://freemodel.in (do NOT add /v1 or /v1/messages)
+6. Paste your fm_ key as Bearer API Key, hit Apply Changes, and restart`,
+    url: "https://freemodel.in",
+    urlLabel: "Open FreeModel",
+    featured: false,
+  },
+  {
     id: "free-claude-code",
     keyword: "PASS",
     category: "credits",
@@ -311,6 +629,20 @@ for f in *.pdf *.docx *.xlsx *.pptx; do markitdown "$f" -o "\${f%.*}.md"; done`,
     url: "https://github.com/Alishahryar1/free-claude-code",
     secondaryUrl: "https://github.com/cheaper-inference/OmniRoute",
     secondaryLabel: "OmniRoute",
+    featured: false,
+  },
+  {
+    id: "x-rewards",
+    keyword: "XPAYOUT",
+    category: "credits",
+    type: "link",
+    icon: "award",
+    badge: "Creator program",
+    title: "X Video Kickstart Application",
+    description:
+      "Official application page referenced in the X video creator rewards reel.",
+    meta: "x-video-kickstart.grok.me",
+    url: "https://x-video-kickstart.grok.me/",
     featured: false,
   },
   {
@@ -358,6 +690,34 @@ for f in *.pdf *.docx *.xlsx *.pptx; do markitdown "$f" -o "\${f%.*}.md"; done`,
     featured: false,
   },
   {
+    id: "cdn-system-design",
+    keyword: "CDNKIT",
+    category: "guide",
+    type: "link",
+    icon: "book-open",
+    badge: "Free article",
+    title: "System Design for Beginners Guide",
+    description:
+      "Full article by Shivam Bhadani covering CDNs, caching, load balancers, scaling, databases, CAP, and Kafka.",
+    meta: "Medium · Free read",
+    url: "https://medium.com/@shivambhadani_/system-design-for-beginners-everything-you-need-in-one-article-c74eb702540b",
+    featured: false,
+  },
+  {
+    id: "neon-vs-opus",
+    keyword: "NEON",
+    category: "guide",
+    type: "link",
+    icon: "cpu",
+    badge: "Benchmark",
+    title: "Gemini 4 Neon vs Claude Opus 5.5",
+    description:
+      "Artificial Analysis benchmark breakdown cited in the Neon vs Opus comparison reel.",
+    meta: "artificialanalysis.ai",
+    url: "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
+    featured: false,
+  },
+  {
     id: "court-skill",
     keyword: "CLAUDECOURT",
     category: "tool",
@@ -388,22 +748,6 @@ for f in *.pdf *.docx *.xlsx *.pptx; do markitdown "$f" -o "\${f%.*}.md"; done`,
     featured: false,
   },
   {
-    id: "design-skills-stack",
-    keyword: "DESIGN",
-    category: "tool",
-    type: "link",
-    icon: "palette",
-    badge: "4-skill stack",
-    title: "UI UX Pro Max + Design Skills",
-    description:
-      "The 4-skill frontend stack from the redesign reel: UI UX Pro Max, Hallmark, Impeccable, and Unslop.",
-    meta: "nextlevelbuilder · GitHub",
-    url: "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    secondaryUrl: "https://github.com/Nutlope/hallmark",
-    secondaryLabel: "Hallmark",
-    featured: false,
-  },
-  {
     id: "google-harness2",
     keyword: "HARNESS2",
     category: "tool",
@@ -412,7 +756,7 @@ for f in *.pdf *.docx *.xlsx *.pptx; do markitdown "$f" -o "\${f%.*}.md"; done`,
     badge: "Google Research",
     title: "Harness2 Agent Evaluation",
     description:
-      "Open-source framework from Google Research with docs, benchmarks, and companion paper.",
+      "Open-source framework from Google Research with docs, benchmarks, and companion arXiv paper.",
     meta: "google-research · GitHub",
     url: "https://github.com/google-research/harness2",
     secondaryUrl: "https://harness2.github.io",
