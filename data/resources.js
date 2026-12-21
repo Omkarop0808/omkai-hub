@@ -36,12 +36,12 @@ window.OMKAI_PRODUCTS = [
       "Build a 1080×1920 coded 3D Reels channel locally with $0/clip in video and voice API fees. Includes the 10-page illustrated guide, 3 master prompts, drop-in rules file, and 4 starter scripts.",
     price: "$5",
     oldPrice: "$15",
-    priceNote: "Launch price · India PPP enabled",
+    priceNote: "Launch $5 · 2-Playbook Bundle $7 · India PPP",
     badge: "Best seller",
     meta: "10-page PDF + starter kit",
     cover: "assets/cover-zero-credit-3d.jpg",
     coverAlt: "The Zero-Credit 3D Reels Playbook cover showing a 3D animated studio scene",
-    url: "https://omkaidev.gumroad.com/l/zero-credit-3d-reels",
+    url: "https://omkaidev.gumroad.com/l/zero-credit-3d-reels?utm_source=omkai_hub&utm_medium=storefront&utm_campaign=sprint_dec26&utm_content=card1",
     ctaLabel: "Get on Gumroad",
     featured: true,
     highlights: [
@@ -56,15 +56,14 @@ window.OMKAI_PRODUCTS = [
     title: "Coded Cel-Shaded 3D Shorts Playbook",
     description:
       "Make story-driven cel-shaded 3D vertical Shorts in pure code—zero AI video generators and zero monthly credits. Covers the 6-beat format, camera moves, and 9 real bug fixes.",
-    price: "$1",
+    price: "$3",
     oldPrice: "$5",
-    priceNote: "80% off launch · instant PDF",
+    priceNote: "40% off launch · or +$2 inside 3D Reels Bundle",
     badge: "New drop",
     meta: "7-page PDF · 8 prompts",
     cover: "assets/cover-coded-3d-shorts.jpg",
     coverAlt: "Coded Cel-Shaded 3D Shorts Playbook cover with 6-beat storyboard preview",
-    // Replace with your direct /l/<slug> URL once published on Gumroad
-    url: "https://omkaidev.gumroad.com",
+    url: "https://omkaidev.gumroad.com/l/coded-3d-shorts?utm_source=omkai_hub&utm_medium=storefront&utm_campaign=sprint_dec26&utm_content=card2",
     ctaLabel: "Get on Gumroad",
     featured: false,
     highlights: [
@@ -90,6 +89,8 @@ window.OMKAI_RESOURCES = [
     meta: "4 slides · omkai.dev",
     url: "https://omkai-claude-autopilot.space.fast/",
     urlLabel: "Open full web guide",
+    secondaryUrl: "https://omkaidev.gumroad.com/l/zero-credit-3d-reels?utm_source=omkai_hub&utm_medium=autopilot_bridge&utm_campaign=sprint_dec26&utm_content=free_card",
+    secondaryLabel: "Get Starter Kit ($5)",
     featured: false,
     slides: [
       {
