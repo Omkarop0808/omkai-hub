@@ -619,6 +619,7 @@
   if (copyUpiBtn) {
     copyUpiBtn.addEventListener("click", () => {
       copyText(supportCfg.upiId, copyUpiBtn);
+      showToast("UPI ID copied — paste in GPay or PhonePe");
     });
   }
 

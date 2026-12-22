@@ -36,9 +36,10 @@
         </a>
 
         <div class="header-actions">
-          <button type="button" class="pill-sticker pill-sticker--tip" id="open-support-header" data-open-support aria-haspopup="dialog" aria-controls="support-modal">
-            <span class="pill-icon" aria-hidden="true" data-icon="heart-sm"></span>
-            <span>Tip</span>
+          <button type="button" class="pill-sticker pill-sticker--tip" id="open-support-header" data-open-support aria-haspopup="dialog" aria-controls="support-modal" aria-label="Show some love — optional tip">
+            <span class="pill-icon tip-heart-icon" aria-hidden="true" data-icon="heart-sm"></span>
+            <span class="tip-label-short">Tip</span>
+            <span class="tip-label-full" aria-hidden="true">Show some love</span>
           </button>
           <a class="pill-sticker pill-sticker--yellow" id="top-store-link" href="https://omkaidev.gumroad.com" target="_blank" rel="noopener noreferrer">
             <span>Gumroad store</span>
@@ -146,9 +147,9 @@
           <span class="support-slip-stamp">100% optional</span>
           <div class="support-slip-top">
             <span class="support-slip-eyebrow">FREE FOREVER · CURATED BY HAND</span>
-            <h3 class="support-slip-title" id="support-slip-title">Found a repo that saved you hours?</h3>
+            <h3 class="support-slip-title" id="support-slip-title">Found a repo that <mark class="hl-mark">saved you hours</mark>?</h3>
             <p class="support-slip-body">
-              Every open-source tool, prompt, and breakdown in this vault stays free. If something here helped you ship faster, you can leave a small tip &mdash; any amount you feel like.
+              Every open-source tool, prompt, and breakdown here stays <mark class="hl-mark hl-mark--soft">free forever</mark>. If something helped you ship faster, leave a small tip &mdash; any amount you feel like.
             </p>
           </div>
           <div class="support-slip-stub">
@@ -195,7 +196,7 @@
 
       <h2 class="support-modal-title" id="support-modal-title">Fuel the next reel</h2>
       <p class="support-modal-sub">
-        Everything in the vault is free forever. Drop a small tip only if my reels or tools genuinely helped you.
+        Everything in the vault is <mark class="hl-mark">free forever</mark>. Drop a small tip only if my reels or tools <mark class="hl-mark hl-mark--soft">genuinely helped you</mark>.
       </p>
 
       <div class="tip-presets" id="tip-presets" role="group" aria-label="Suggested tip amounts">
@@ -219,17 +220,14 @@
           <span id="support-upi-label">Open UPI App</span>
           <span class="btn-icon" aria-hidden="true" data-icon="arrow-up-right-sm"></span>
         </a>
-        <div class="upi-copy-row">
-          <code class="upi-id-code" id="support-upi-code">patilomkar0806@okaxis</code>
-          <button type="button" class="upi-copy-btn" id="copy-upi-btn">
-            <span class="btn-icon" aria-hidden="true" data-icon="copy"></span>
-            <span>Copy UPI</span>
-          </button>
-        </div>
+        <button type="button" class="upi-copy-btn upi-copy-btn--full" id="copy-upi-btn">
+          <span class="btn-icon" aria-hidden="true" data-icon="copy"></span>
+          <span>Copy UPI ID</span>
+        </button>
       </div>
 
       <p class="support-modal-footnote">
-        On Instagram&rsquo;s mobile browser? Tap <strong>Copy UPI</strong> and paste in GPay. Zero pressure &mdash; even sharing a reel with a dev friend means a lot.
+        On Instagram&rsquo;s mobile browser? Tap <strong>Copy UPI ID</strong> and paste in GPay. Zero pressure &mdash; even sharing a reel with a dev friend means a lot.
       </p>
     </div>
   </div>

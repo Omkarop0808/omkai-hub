@@ -226,19 +226,108 @@ textarea:disabled {
   background: var(--surface-yellow-hover);
 }
 
+@keyframes tipGlowPulse {
+  0%, 100% {
+    box-shadow: var(--shadow-sticker-sm), 0 0 0 0 rgba(250, 204, 21, 0.55);
+  }
+  50% {
+    box-shadow: var(--shadow-sticker-sm), 0 0 0 6px rgba(250, 204, 21, 0);
+  }
+}
+
+@keyframes heartBeat {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.22); }
+  50% { transform: scale(0.98); }
+  75% { transform: scale(1.14); }
+}
+
 .pill-sticker--tip {
   cursor: pointer;
   background: var(--surface-paper);
   color: var(--text-primary);
   transform: rotate(-1.2deg);
+  animation: tipGlowPulse 2.8s ease-in-out infinite;
+  transition: transform 180ms ease, background-color 180ms ease, padding 180ms ease;
 }
 
-.pill-sticker--tip .pill-icon {
+.pill-sticker--tip .tip-heart-icon {
   color: var(--surface-red);
+  transition: transform 180ms ease;
 }
 
-.pill-sticker--tip:hover {
-  background: var(--surface-tint);
+.pill-sticker--tip .tip-heart-icon svg path {
+  fill: rgba(220, 38, 38, 0.14);
+  transition: fill 180ms ease;
+}
+
+.tip-label-full {
+  display: inline-block;
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  margin-left: -6px;
+  transition: max-width 220ms cubic-bezier(0.22, 1, 0.36, 1), opacity 180ms ease, margin-left 220ms ease;
+}
+
+.tip-label-short {
+  display: inline-block;
+  max-width: 48px;
+  opacity: 1;
+  overflow: hidden;
+  transition: max-width 180ms ease, opacity 140ms ease;
+}
+
+.pill-sticker--tip:hover,
+.pill-sticker--tip:focus-visible {
+  background: #fffbeb;
+  transform: rotate(0deg) translateY(-1px);
+  animation: none;
+  box-shadow: var(--shadow-sticker-sm), 0 0 16px rgba(250, 204, 21, 0.48);
+}
+
+.pill-sticker--tip:hover .tip-heart-icon,
+.pill-sticker--tip:focus-visible .tip-heart-icon {
+  animation: heartBeat 0.55s ease;
+}
+
+.pill-sticker--tip:hover .tip-heart-icon svg path,
+.pill-sticker--tip:focus-visible .tip-heart-icon svg path {
+  fill: var(--surface-red);
+}
+
+@media (hover: hover) and (min-width: 520px) {
+  .pill-sticker--tip:hover .tip-label-short,
+  .pill-sticker--tip:focus-visible .tip-label-short {
+    max-width: 0;
+    opacity: 0;
+  }
+
+  .pill-sticker--tip:hover .tip-label-full,
+  .pill-sticker--tip:focus-visible .tip-label-full {
+    max-width: 128px;
+    opacity: 1;
+    margin-left: 0;
+  }
+}
+
+/* Tactile Highlighter Marks */
+.hl-mark {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: #fef08a;
+  color: var(--text-primary);
+  font-weight: 800;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.hl-mark--soft {
+  background: #e0ecff;
+  color: var(--surface-navy-badge);
+  font-weight: 700;
 }
 
 .pill-icon {
@@ -1372,11 +1461,26 @@ a.resource-main {
 
 .support-slip-btn .btn-icon {
   color: var(--surface-red);
+  transition: transform 180ms ease;
+}
+
+.support-slip-btn .btn-icon svg path {
+  fill: rgba(220, 38, 38, 0.16);
+  transition: fill 180ms ease;
 }
 
 .support-slip-btn:hover {
   background: var(--surface-yellow-hover);
   transform: translateY(-1px);
+  box-shadow: var(--shadow-sticker-sm), 0 0 18px rgba(250, 204, 21, 0.55);
+}
+
+.support-slip-btn:hover .btn-icon {
+  animation: heartBeat 0.55s ease;
+}
+
+.support-slip-btn:hover .btn-icon svg path {
+  fill: var(--surface-red);
 }
 
 .support-slip-btn:active {
@@ -1626,18 +1730,24 @@ a.resource-main {
 .upi-copy-btn {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  min-height: 36px;
-  padding: var(--space-1) var(--space-3);
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: var(--space-2) var(--space-4);
   border-radius: var(--radius-pill);
   border: 2px solid var(--border-ink);
   background: var(--surface-paper);
   color: var(--text-primary);
-  font-size: 0.8rem;
+  font-size: 0.88rem;
   font-weight: 700;
   cursor: pointer;
   flex-shrink: 0;
+  box-shadow: var(--shadow-sticker-sm);
   transition: background-color 120ms ease, transform 120ms ease;
+}
+
+.upi-copy-btn--full {
+  width: 100%;
 }
 
 .upi-copy-btn:hover {
