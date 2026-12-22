@@ -77,6 +77,23 @@ window.OMKAI_PRODUCTS = [
 // Free Resources, Playbooks, Prompts, and Repos from Reels (deduplicated)
 window.OMKAI_RESOURCES = [
   {
+    id: "anthropic-rattle",
+    keyword: "RATTLE",
+    category: "guide",
+    type: "link",
+    icon: "terminal",
+    badge: "New · 30K+ ★",
+    title: "Anthropic Rattle + AnTT Interactive Docs",
+    description:
+      "Anthropic's open-source Rust-like language built for AI agents that proves code won't crash at compile time. Interactive contract builder, Agent Skills & examples (research preview).",
+    meta: "rattlelang.dev · Apache-2.0",
+    url: "https://rattlelang.dev/",
+    urlLabel: "Open Rattle Docs",
+    secondaryUrl: "https://github.com/anthropics/rattle",
+    secondaryLabel: "GitHub Repo",
+    featured: false,
+  },
+  {
     id: "autopilot",
     keyword: "AUTOPILOT",
     category: "guide",
