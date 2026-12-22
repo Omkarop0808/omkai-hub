@@ -24,6 +24,12 @@ window.OMKAI_CONFIG = {
   threadsUrl: "https://www.threads.com/@omkai.dev",
   youtubeUrl: "https://www.youtube.com/@omkaidev",
   avatar: "assets/omkai-avatar.jpg",
+  support: {
+    upiId: "patilomkar0806@okaxis",
+    upiName: "Omkar Patil",
+    qrImage: "assets/gpay-qr.jpg",
+    note: "omkai.dev vault tip",
+  },
 };
 
 // Paid Digital Products & Gumroad Guides (shown in the top Storefront section)

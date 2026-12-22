@@ -37,6 +37,7 @@
     check: '<polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>',
     copy: '<rect x="9" y="9" width="12" height="12" rx="2" stroke="currentColor" stroke-width="2" fill="none"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke="currentColor" stroke-width="2" fill="none"/>',
     "x-sm": '<line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>',
+    "heart-sm": '<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/>',
     instagram: '<rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>',
     "at-sign": '<circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" fill="none"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-3.92 7.94" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>',
     youtube: '<rect x="2" y="5" width="20" height="14" rx="4" stroke="currentColor" stroke-width="2" fill="none"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor"/>',
@@ -516,7 +517,112 @@
     renderResources();
   });
 
-  // Deep-link support: #unslop, #wan22, #zero-credit-3d-reels, or ?k=WAN
+  // Optional Support / Tip Modal
+  const supportModal = document.getElementById("support-modal");
+  const closeSupportBtn = document.getElementById("close-support-modal");
+  const tipPresets = document.getElementById("tip-presets");
+  const supportUpiLink = document.getElementById("support-upi-link");
+  const supportUpiLabel = document.getElementById("support-upi-label");
+  const supportQrCaption = document.getElementById("support-qr-caption");
+  const supportQrImg = document.getElementById("support-qr-img");
+  const supportUpiCode = document.getElementById("support-upi-code");
+  const copyUpiBtn = document.getElementById("copy-upi-btn");
+  let lastSupportTrigger = null;
+
+  const supportCfg = Object.assign(
+    {
+      upiId: "patilomkar0806@okaxis",
+      upiName: "Omkar Patil",
+      qrImage: "assets/gpay-qr.jpg",
+      note: "omkai.dev vault tip",
+    },
+    baseConfig.support || {}
+  );
+
+  function buildUpiUri(amount) {
+    const base =
+      `upi://pay?pa=${supportCfg.upiId}` +
+      `&pn=${encodeURIComponent(supportCfg.upiName)}` +
+      `&tn=${encodeURIComponent(supportCfg.note)}&cu=INR`;
+    return amount ? `${base}&am=${encodeURIComponent(amount)}` : base;
+  }
+
+  function applyTipAmount(amount) {
+    if (supportUpiLink) supportUpiLink.href = buildUpiUri(amount);
+    if (supportUpiLabel) {
+      supportUpiLabel.textContent = amount ? `Pay ₹${amount} via UPI App` : "Open UPI App";
+    }
+    if (supportQrCaption) {
+      supportQrCaption.textContent = amount
+        ? `Preset ₹${amount} ready in UPI app — or scan QR for any amount`
+        : "Scan with GPay, PhonePe, or Paytm — enter any amount";
+    }
+  }
+
+  function openSupportModal(triggerEl) {
+    if (!supportModal) return;
+    lastSupportTrigger = triggerEl || document.activeElement;
+    if (supportQrImg && supportCfg.qrImage) supportQrImg.src = supportCfg.qrImage;
+    if (supportUpiCode) supportUpiCode.textContent = supportCfg.upiId;
+    applyTipAmount("");
+    if (tipPresets) {
+      tipPresets.querySelectorAll(".tip-chip").forEach((c) => {
+        c.classList.toggle("is-active", c.getAttribute("data-tip-amount") === "");
+      });
+    }
+    supportModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (closeSupportBtn) closeSupportBtn.focus();
+  }
+
+  function closeSupportModal() {
+    if (!supportModal || supportModal.hidden) return;
+    supportModal.hidden = true;
+    document.body.style.overflow = "";
+    if (lastSupportTrigger && typeof lastSupportTrigger.focus === "function") {
+      lastSupportTrigger.focus();
+    }
+  }
+
+  document.querySelectorAll("[data-open-support]").forEach((btn) => {
+    btn.addEventListener("click", () => openSupportModal(btn));
+  });
+
+  if (closeSupportBtn) {
+    closeSupportBtn.addEventListener("click", closeSupportModal);
+  }
+
+  if (supportModal) {
+    supportModal.addEventListener("click", (ev) => {
+      if (ev.target === supportModal) closeSupportModal();
+    });
+  }
+
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key === "Escape" && supportModal && !supportModal.hidden) {
+      closeSupportModal();
+    }
+  });
+
+  if (tipPresets) {
+    tipPresets.addEventListener("click", (ev) => {
+      const chip = ev.target.closest("[data-tip-amount]");
+      if (!chip) return;
+      const amt = chip.getAttribute("data-tip-amount") || "";
+      tipPresets.querySelectorAll(".tip-chip").forEach((c) => {
+        c.classList.toggle("is-active", c === chip);
+      });
+      applyTipAmount(amt);
+    });
+  }
+
+  if (copyUpiBtn) {
+    copyUpiBtn.addEventListener("click", () => {
+      copyText(supportCfg.upiId, copyUpiBtn);
+    });
+  }
+
+  // Deep-link support: #unslop, #wan22, #zero-credit-3d-reels, #tip, or ?k=WAN
   function handleDeepLink() {
     const params = new URLSearchParams(window.location.search);
     const kw = params.get("k");
@@ -529,6 +635,11 @@
 
     const hashId = window.location.hash.replace(/^#/, "").trim();
     if (!hashId) return;
+
+    if (hashId.toLowerCase() === "tip" || hashId.toLowerCase() === "support") {
+      openSupportModal(document.getElementById("open-support-slip"));
+      return;
+    }
 
     const matchResource = allResources().find(
       (r) =>
