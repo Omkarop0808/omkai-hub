@@ -83,6 +83,21 @@ window.OMKAI_PRODUCTS = [
 // Free Resources, Playbooks, Prompts, and Repos from Reels (deduplicated)
 window.OMKAI_RESOURCES = [
   {
+    id: "wifi-claude-code",
+    keyword: "WIFI",
+    category: "guide",
+    type: "link",
+    icon: "terminal",
+    badge: "New · Free guide",
+    title: "Make Your Wi-Fi Faster With Claude Code",
+    description:
+      "Every copy-paste prompt from my Wi-Fi reel: router speed test, background bandwidth hogs, 5 GHz & DNS fixes, unknown device flagging, backup & instant undo.",
+    meta: "omkaidev.vercel.app/wifi.html · 7 prompts",
+    url: "https://omkaidev.vercel.app/wifi.html",
+    urlLabel: "Open Wi-Fi Prompts Guide",
+    featured: false,
+  },
+  {
     id: "anthropic-rattle",
     keyword: "RATTLE",
     category: "guide",

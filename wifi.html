@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Make Your Wi-Fi Faster With Claude Code — @omkai.dev</title>
+<meta name="description" content="Every copy-paste prompt from @omkai.dev's Claude Code Wi-Fi reel: speed diagnostics, background bandwidth hogs, unknown device flagging, safe backup & undo."/>
+<style>
+:root{--bg:#FAF8F4;--card:#F2EFE8;--ink:#141413;--muted:#5E5B55;--accent:#D96B43;--accent-bg:#FCECE6;--code:#15161A;--line:#E5E0D5;--ok:#15803D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Inter','Segoe UI',sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:740px;margin:0 auto;padding:28px 18px 72px}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.topbar a{color:var(--muted);text-decoration:none}
+.pill{background:#141413;color:#fff;padding:6px 13px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.02em;text-transform:none}
+.pill b{color:var(--accent)}
+.kicker{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(34px,7vw,50px);line-height:1.08;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:18px;color:var(--muted);margin-bottom:26px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:18px 0 28px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.num{width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;margin-bottom:8px}
+.step h3{font-size:16px;margin-bottom:4px}
+.step p{font-size:14px;color:var(--muted)}
+section{margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+h2{font-family:Georgia,'Times New Roman',serif;font-size:28px;margin-bottom:10px}
+.pbox{background:var(--code);color:#F3F4F6;border-radius:14px;overflow:hidden;margin:14px 0 18px;border:1px solid #262830}
+.pbar{background:var(--accent);color:#141413;padding:9px 14px;display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.cbtn{background:#141413;color:#fff;border:0;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:700;cursor:pointer}
+.cbtn.ok{background:var(--ok)}
+pre{padding:16px;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;font-size:14px;line-height:1.58}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0;font-size:14px}
+.note.warn{background:var(--accent-bg);border-color:#F3C5B3}
+.note strong{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th{background:#141413;color:#fff;text-align:left;padding:10px 12px;font-size:11px;letter-spacing:.07em;text-transform:uppercase}
+td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:700;width:34%}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.mini b{display:block;font-size:15px;margin-bottom:4px}
+.mini span{font-size:13.5px;color:var(--muted)}
+.cta{background:var(--accent);color:#141413;border-radius:16px;padding:22px;margin-top:34px}
+.cta h3{font-family:Georgia,serif;font-size:23px;margin-bottom:6px}
+.cta p{font-size:15px;opacity:.92}
+footer{margin-top:36px;text-align:center;font-size:13px;color:var(--muted)}
+footer a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:1.5px solid var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a href="/">← Back to @omkai.dev Vault</a>
+    <span class="pill"><b>&gt;_</b> Claude Code</span>
+  </div>
+
+  <div class="kicker">Free Guide · The Prompts From My Wi-Fi Reel</div>
+  <h1>Make Your Wi-Fi Faster With Claude Code</h1>
+  <p class="sub">…catch background bandwidth hogs, apply safe fixes, and spot any unknown device on your network.</p>
+
+  <div class="grid3">
+    <div class="step"><div class="num">1</div><h3>Connect</h3><p>Open the Code tab in Claude Desktop (or Claude Code CLI) on your home Wi-Fi.</p></div>
+    <div class="step"><div class="num">2</div><h3>Speed it up</h3><p>Back up first, review every fix, approve only what you want, and re-test.</p></div>
+    <div class="step"><div class="num">3</div><h3>Lock it down</h3><p>List every connected device, flag strangers, block intruders, and harden settings.</p></div>
+  </div>
+
+  <section>
+    <div class="kicker">Copy This First</div>
+    <h2>All-In-One Master Prompt</h2>
+    <p class="sub" style="font-size:15px;margin-bottom:10px">Paste this once in Claude Code to run the entire diagnostic &amp; security audit safely step-by-step:</p>
+    <div class="pbox">
+      <div class="pbar"><span>All Prompts · Copy &amp; Paste</span><button class="cbtn" onclick="cp(this)">Copy</button></div>
+      <pre>Work through these in order, each under its own short heading:
+
+1. Connect to my router and find everything that's slowing my Wi-Fi down (speed test, Wi-Fi band, crowded neighbor channels, router firmware, and background apps eating bandwidth).
+2. Show me every fix you found, apply only the ones I say yes to, then run the speed test again.
+3. Show me every device connected to my Wi-Fi and flag anything you don't recognize.
+4. Tell me what each device actually is and flag anything you can't identify.
+5. Block anything I confirm isn't mine and lock my network down so nobody can get in.
+
+Back up my router settings and ask me before changing anything. When you need my router password, open the router's login page and let me type it in myself.</pre>
+    </div>
+    <div class="note warn"><strong>Heads up</strong>Only run this on your own home network — never on a hotel, Airbnb, office, school, or neighbor's Wi-Fi. Never paste your router admin password directly into the chat; always type it straight into your router's login page.</div>
+  </section>
+
+  <section>
+    <div class="kicker">Start Here</div>
+    <h2>What You Need</h2>
+    <table>
+      <tr><th>Requirement</th><th>Details</th></tr>
+      <tr><td>Computer on Wi-Fi</td><td>Mac or Windows laptop connected to your home Wi-Fi (not a VPN or mobile hotspot).</td></tr>
+      <tr><td>Claude Desktop / Code</td><td>Free download at claude.com/download (Code tab on desktop, not the phone app).</td></tr>
+      <tr><td>Paid Claude plan</td><td>Claude Pro or higher (Claude Code isn't included on the free plan; this guide &amp; prompts are 100% free).</td></tr>
+      <tr><td>Router admin password</td><td>Printed on your router's sticker — usually different from your Wi-Fi password.</td></tr>
+      <tr><td>Your plan speed</td><td>Example: 300 Mbps or 1 Gbps. Check your ISP bill or app so Claude can compare.</td></tr>
+    </table>
+    <div class="note"><strong>Router compatibility</strong><b>Web login routers</b> (Netgear, TP-Link, Asus, ISP gateways): Claude can run checks, back up settings, and walk through changes directly. <b>App-only routers</b> (eero, Google Nest Wifi, TP-Link Deco): Claude still fixes your computer side, detects devices, and tells you the exact taps inside your router's app.</div>
+  </section>
+
+  <section>
+    <div class="kicker">Step-By-Step Prompts</div>
+    <h2>Run One Beat at a Time</h2>
+
+    <div class="pbox">
+      <div class="pbar"><span>Prompt 1 · Diagnose Speed &amp; Background Hogs</span><button class="cbtn" onclick="cp(this)">Copy</button></div>
+      <pre>Connect to my router and find everything that's slowing my Wi-Fi down.</pre>
+    </div>
+
+    <div class="pbox">
+      <div class="pbar"><span>Prompt 2 · Apply Approved Fixes &amp; Re-Test</span><button class="cbtn" onclick="cp(this)">Copy</button></div>
+      <pre>Yes, back up my router settings first, make those fixes, and run the speed test again.</pre>
+    </div>
+
+    <div class="pbox">
+      <div class="pbar"><span>Prompt 3 · List Every Connected Device</span><button class="cbtn" onclick="cp(this)">Copy</button></div>
+      <pre>Now show me every device connected to my Wi-Fi and flag anything you don't recognize.</pre>
+    </div>
+
+    <div class="pbox">
+      <div class="pbar"><span>Prompt 4 · Identify Unknown Devices</span><button class="cbtn" onclick="cp(this)">Copy</button></div>
+      <pre>Tell me what each one of these devices actually is and flag anything you can't identify.</pre>
+    </div>
+    <div class="note"><strong>Private Wi-Fi Address Tip</strong>iPhones and Android phones randomize MAC addresses, so a family phone can look like an "Unknown device". Turn Wi-Fi off on one phone for 30 seconds and ask Claude: <i>"Which device just disappeared?"</i> before blocking anything.</div>
+
+    <div class="pbox">
+      <div class="pbar"><span>Prompt 5 · Block Strangers &amp; Lock Down</span><button class="cbtn" onclick="cp(this)">Copy</button></div>
+      <pre>Block anything I confirm isn't mine and secure my network for good so no one can get into it.</pre>
+    </div>
+
+    <div class="grid2">
+      <div class="mini"><b>WPS switched off</b><span>Disables the push-button shortcut attackers abuse to join networks.</span></div>
+      <div class="mini"><b>WPA3 / WPA2 enabled</b><span>Enforces modern Wi-Fi encryption across your home devices.</span></div>
+      <div class="mini"><b>Fresh admin password</b><span>Replaces the default sticker password (save it in a password manager).</span></div>
+      <div class="mini"><b>Firmware updated</b><span>Patches router vulnerabilities and disables remote WAN management.</span></div>
+    </div>
+
+    <div class="pbox">
+      <div class="pbar"><span>Prompt 6 · Instant Undo / Rollback</span><button class="cbtn" onclick="cp(this)">Copy</button></div>
+      <pre>Something stopped working after your changes. Put my router and my computer back the way they were, using the backup you saved.</pre>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker">Troubleshooting</div>
+    <h2>Quick Fixes</h2>
+    <table>
+      <tr><th>If this happens</th><th>Try this</th></tr>
+      <tr><td>Can't see the Code tab</td><td>Install Claude Desktop on Mac/Windows and sign in with a paid Claude plan (Pro+).</td></tr>
+      <tr><td>Claude can't reach router</td><td>Connect directly to home Wi-Fi (disable VPN). On macOS, enable Claude under System Settings › Privacy &amp; Security › Local Network.</td></tr>
+      <tr><td>Admin password fails</td><td>Check the router sticker for "Admin password" or "Device access code" — not your Wi-Fi password.</td></tr>
+      <tr><td>Speed barely changed</td><td>Your Wi-Fi may already be maxing out your ISP plan. Ask Claude: <i>"Is my plan the bottleneck?"</i></td></tr>
+      <tr><td>Blocked your own phone</td><td>Ask Claude: <i>"Unblock [DEVICE NAME]"</i> and verify the rest of your family devices.</td></tr>
+      <tr><td>Locked out completely</td><td>Hold the tiny physical reset pinhole on your router for 10 seconds to restore factory sticker defaults.</td></tr>
+    </table>
+  </section>
+
+  <div class="cta">
+    <h3>Do this in 3 minutes today</h3>
+    <p>Create an empty <b>WiFi</b> folder on your Desktop, open it in Claude Code, snap a photo of your router sticker, and paste Prompt 1.</p>
+  </div>
+
+  <footer>
+    Built by <a href="https://instagram.com/omkai.dev" target="_blank">@omkai.dev</a> · All free AI guides &amp; tools at <a href="https://omkaidev.vercel.app" target="_blank">omkaidev.vercel.app</a>
+  </footer>
+</div>
+<script>
+function cp(btn){
+  const text=btn.closest('.pbox').querySelector('pre').innerText;
+  navigator.clipboard.writeText(text).then(()=>{
+    const old=btn.textContent; btn.textContent='Copied ✓'; btn.classList.add('ok');
+    setTimeout(()=>{btn.textContent=old; btn.classList.remove('ok');},1600);
+  });
+}
+</script>
+</body>
+</html>
