@@ -83,6 +83,21 @@ window.OMKAI_PRODUCTS = [
 // Free Resources, Playbooks, Prompts, and Repos from Reels (deduplicated)
 window.OMKAI_RESOURCES = [
   {
+    id: "codex-oss-free",
+    keyword: "CODEX",
+    category: "tool",
+    type: "link",
+    icon: "sparkles",
+    badge: "New · 6 mo Pro Free",
+    title: "OpenAI Codex for Open Source (6 Months ChatGPT Pro Free)",
+    description:
+      "Official OpenAI grant giving active open-source maintainers 6 months of ChatGPT Pro (worth ₹64,000) with Codex, API credits, and conditional Codex Security access.",
+    meta: "openai.com/form/codex-for-oss · Official OpenAI",
+    url: "https://openai.com/form/codex-for-oss/",
+    urlLabel: "Open Official Application Form",
+    featured: false,
+  },
+  {
     id: "wifi-claude-code",
     keyword: "WIFI",
     category: "guide",
