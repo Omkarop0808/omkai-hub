@@ -83,6 +83,20 @@ window.OMKAI_PRODUCTS = [
 // Free Resources, Playbooks, Prompts, and Repos from Reels (deduplicated)
 window.OMKAI_RESOURCES = [
   {
+    id: "claude-iphone-widgets",
+    keyword: "WIDGET",
+    category: "prompt",
+    type: "link",
+    icon: "sparkles",
+    badge: "New · 10 Prompts",
+    title: "10 Best Claude iPhone Widget Prompts",
+    description:
+      "Copy-paste prompts to turn your iPhone home screen into a live dashboard with Claude custom widgets on iOS 26.4+ — morning brief, Google Sheets budget, habit heatmap, and one-tap Archive.",
+    meta: "Interactive prompt page · Free",
+    url: "https://omkaidev.vercel.app/widgets",
+    ctaLabel: "Open 10 prompts",
+  },
+  {
     id: "codex-oss-free",
     keyword: "CODEX",
     category: "tool",

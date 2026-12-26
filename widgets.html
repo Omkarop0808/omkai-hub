@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>10 Best Claude iPhone Widget Prompts — @omkai.dev</title>
+<meta name="description" content="10 copy-paste prompts from @omkai.dev's reel to turn your iPhone home screen into a live dashboard with Claude custom widgets on iOS 26.4+."/>
+<style>
+:root{--bg:#FAF8F4;--card:#F2EFE8;--ink:#141413;--muted:#5E5B55;--accent:#D96B43;--accent-bg:#FCECE6;--code:#15161A;--line:#E5E0D5;--ok:#15803D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Inter','Segoe UI',sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:740px;margin:0 auto;padding:28px 18px 72px}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.topbar a{color:var(--muted);text-decoration:none}
+.pill{background:#141413;color:#fff;padding:6px 13px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.02em;text-transform:none}
+.pill b{color:var(--accent)}
+.kicker{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(34px,7vw,50px);line-height:1.08;letter-spacing:-.02em;margin-bottom:12px}
+.sub{font-size:18px;color:var(--muted);margin-bottom:24px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:18px 0 28px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.num{width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;margin-bottom:8px}
+.step h3{font-size:16px;margin-bottom:4px}
+.step p{font-size:14px;color:var(--muted)}
+.note{background:var(--accent-bg);border:1px solid #F3C5B3;border-radius:12px;padding:14px 16px;margin:18px 0;font-size:14px}
+.note strong{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.pbox{background:var(--code);color:#F3F4F6;border-radius:14px;overflow:hidden;margin:14px 0 18px;border:1px solid #262830}
+.pbar{background:var(--accent);color:#141413;padding:9px 14px;display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;gap:10px}
+.cbtn{background:#141413;color:#fff;border:0;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:700;cursor:pointer;flex-shrink:0}
+.cbtn.ok{background:var(--ok)}
+pre{padding:16px;white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;font-size:14px;line-height:1.58}
+.cta{background:#141413;color:#fff;border-radius:16px;padding:22px;margin-top:34px;text-align:center}
+.cta h3{font-family:Georgia,serif;font-size:23px;margin-bottom:6px}
+.cta p{font-size:14.5px;opacity:.85;margin-bottom:14px}
+.cta a{display:inline-block;background:#FACC15;color:#141413;font-weight:800;padding:10px 20px;border-radius:999px;text-decoration:none;font-size:14px}
+footer{margin-top:36px;text-align:center;font-size:13px;color:var(--muted)}
+footer a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:1.5px solid var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a href="/">← Back to @omkai.dev Vault</a>
+    <span class="pill"><b>*</b> Claude Widgets</span>
+  </div>
+
+  <div class="kicker">Free Prompt Pack · From the iPhone Widgets Reel</div>
+  <h1>10 Best Claude iPhone Widget Prompts</h1>
+  <p class="sub">Copy any prompt into a regular Claude chat, add the widget to your Home Screen, tap Allow once — and it runs in the background even with the app closed.</p>
+
+  <div class="grid3">
+    <div class="step"><div class="num">1</div><h3>Paste in Claude</h3><p>Open a standard (non-incognito) chat on the latest Claude app.</p></div>
+    <div class="step"><div class="num">2</div><h3>Add to Home Screen</h3><p>Long-press your Home Screen → <b>+</b> → pick <b>Claude</b> → choose your widget.</p></div>
+    <div class="step"><div class="num">3</div><h3>Tap Allow Once</h3><p>Grant connected app access. iOS refreshes every 15–60 min automatically.</p></div>
+  </div>
+
+  <div class="note">
+    <strong>Quick heads-up</strong>
+    Custom AI widgets are currently in <b>beta</b> and require <b>iOS 26.4 or newer</b> (also rolling out on iPadOS 26.4+ &amp; Android). Can also sit on Lock Screen, Control Center, or your Action Button.
+  </div>
+
+  <div id="prompts"></div>
+
+  <div class="cta">
+    <h3>Want the exact code &amp; workflow behind my reels?</h3>
+    <p>Grab my full studio folder with templates, scripts, and motion rules.</p>
+    <a href="https://omkai-studio.vercel.app/" target="_blank" rel="noopener">Explore Reel Skills Studio →</a>
+  </div>
+
+  <footer>Curated by <a href="https://www.instagram.com/omkai.dev/" target="_blank" rel="noopener">@omkai.dev</a> · All prompts free forever</footer>
+</div>
+
+<script>
+const PROMPTS = [
+  ["01 · Morning Brief (Large 4×2)", "Make me a large Home Screen widget with my day every morning: today's calendar events with color-coded bars, my top 3 unread emails with sender + subject, and current weather with today's high."],
+  ["02 · Monthly Budget (Google Sheets)", "Build a medium widget tracking my monthly spending vs my budget from my connected Google Sheets tracker. Show total spent, remaining amount, a progress bar, and my top 3 categories."],
+  ["03 · Habit Streak Heatmap (Small)", "Create a small widget for 'Read 20 pages' showing my current day streak in bold numbers and a 21-day green contribution grid that highlights today when done."],
+  ["04 · Trip Countdown (Small)", "Make a small widget counting down the days left until my next trip (date + destination), with a clean progress bar and departure date underneath."],
+  ["05 · One-Tap Inbox Cleaner (Interactive)", "Build an interactive Inbox widget showing my unread count and an Archive button beside newsletter emails so I can clear junk in one tap straight from my Home Screen."],
+  ["06 · Next Meeting Prep Card (Interactive)", "Make me a Home Screen widget showing my next meeting, a 2-line brief pulled from related emails, and a button to join the call."],
+  ["07 · Daily Water Tracker (Interactive)", "Create a small hydration widget showing glasses drunk today (e.g. 5 of 8), a progress bar, and a quick +1 tap button."],
+  ["08 · Top 3 Priorities To-Do (Interactive)", "Build a medium widget listing only my top 3 must-do tasks for today with tap-to-complete checkboxes that update right from the Home Screen."],
+  ["09 · Exam / Launch Countdown", "Create a medium widget counting down the days to my next exam or product launch, paired with a compact 3-item checklist below it."],
+  ["10 · Evening Recap Brief", "Make a Home Screen widget that summarizes emails I still need to reply to tonight and shows my very first calendar event for tomorrow morning."]
+];
+const box = document.getElementById('prompts');
+PROMPTS.forEach(([title, text], i) => {
+  const el = document.createElement('div');
+  el.className = 'pbox';
+  el.innerHTML = `<div class="pbar"><span>${title}</span><button class="cbtn" data-i="${i}">Copy prompt</button></div><pre>${text}</pre>`;
+  box.appendChild(el);
+});
+box.addEventListener('click', (e) => {
+  const b = e.target.closest('.cbtn');
+  if (!b) return;
+  navigator.clipboard.writeText(PROMPTS[Number(b.dataset.i)][1]).then(() => {
+    const old = b.textContent; b.textContent = 'Copied!'; b.classList.add('ok');
+    setTimeout(() => { b.textContent = old; b.classList.remove('ok'); }, 1500);
+  });
+});
+</script>
+</body>
+</html>
