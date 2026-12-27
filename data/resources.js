@@ -83,6 +83,20 @@ window.OMKAI_PRODUCTS = [
 // Free Resources, Playbooks, Prompts, and Repos from Reels (deduplicated)
 window.OMKAI_RESOURCES = [
   {
+    id: "v0-free-ai-models",
+    keyword: "UNLOCK",
+    category: "tool",
+    type: "link",
+    icon: "sparkles",
+    badge: "New · Free Tier",
+    title: "v0 by Vercel — Build with GPT, Claude & Gemini",
+    description:
+      "Vercel's AI app builder. Describe what you want, pick a model (GPT, Claude or Gemini), and get a working app or UI. Free starter tier, paid credit plans for heavier use.",
+    meta: "v0.app · Free starter tier",
+    url: "https://v0.app/",
+    ctaLabel: "Open v0 Free",
+  },
+  {
     id: "infinall-claude-fable",
     keyword: "FABLE",
     category: "tool",
