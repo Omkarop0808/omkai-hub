@@ -83,6 +83,20 @@ window.OMKAI_PRODUCTS = [
 // Free Resources, Playbooks, Prompts, and Repos from Reels (deduplicated)
 window.OMKAI_RESOURCES = [
   {
+    id: "claude-weekly-credit",
+    keyword: "CLAUDE",
+    category: "tool",
+    type: "link",
+    icon: "sparkles",
+    badge: "New · Official Offer",
+    title: "Claude ₹46,000 ($500) Weekly Free Credit",
+    description:
+      "Official Anthropic offer giving up to $3,500 in usage credits ($500/week through January 8) for Pro, Max, Ultra & Teams users trying Claude Duet.",
+    meta: "x.com/claudeai · Claim before Jan 8",
+    url: "https://x.com/claudeai/status/2131090980371575010?s=20",
+    ctaLabel: "Here It Is — Open",
+  },
+  {
     id: "v0-free-ai-models",
     keyword: "UNLOCK",
     category: "tool",
