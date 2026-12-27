@@ -83,6 +83,20 @@ window.OMKAI_PRODUCTS = [
 // Free Resources, Playbooks, Prompts, and Repos from Reels (deduplicated)
 window.OMKAI_RESOURCES = [
   {
+    id: "infinall-claude-fable",
+    keyword: "FABLE",
+    category: "tool",
+    type: "link",
+    icon: "sparkles",
+    badge: "New · Free Promo Window",
+    title: "Infinall AI — Free Claude Fable 5.2, Opus & Sonnet",
+    description:
+      "All-in-one AI workspace unlocking Claude Fable 5.2, Opus, and Sonnet on its limited-time free promo window — no credit card required.",
+    meta: "infinall.ai · Limited free window",
+    url: "https://infinall.ai/",
+    ctaLabel: "Open Infinall Free",
+  },
+  {
     id: "brink-mac-trackpad",
     keyword: "BRINK",
     category: "tool",
