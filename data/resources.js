@@ -83,6 +83,20 @@ window.OMKAI_PRODUCTS = [
 // Free Resources, Playbooks, Prompts, and Repos from Reels (deduplicated)
 window.OMKAI_RESOURCES = [
   {
+    id: "brink-mac-trackpad",
+    keyword: "BRINK",
+    category: "tool",
+    type: "link",
+    icon: "sparkles",
+    badge: "New · Free Mac App",
+    title: "Brink — MacBook Trackpad Edge Sliders",
+    description:
+      "Free macOS menu bar app (no account needed) turning all 4 edges of your MacBook trackpad into tactile haptic sliders: right = volume, left = screen brightness, top = keyboard light, bottom = video scrub + tap to pause.",
+    meta: "zerowing.in/brink · macOS 13+ · Free",
+    url: "https://zerowing.in/brink/",
+    ctaLabel: "Download Brink (Free)",
+  },
+  {
     id: "claude-iphone-widgets",
     keyword: "WIDGET",
     category: "prompt",
