@@ -83,6 +83,20 @@ window.OMKAI_PRODUCTS = [
 // Free Resources, Playbooks, Prompts, and Repos from Reels (deduplicated)
 window.OMKAI_RESOURCES = [
   {
+    id: "decepticon-ai-hacker",
+    keyword: "HACK",
+    category: "tool",
+    type: "link",
+    icon: "terminal",
+    badge: "New · Open Source",
+    title: "Decepticon — Claude Code for Hacking (Bitter Security)",
+    description:
+      "Open-source multi-agent red-teaming framework (Apache-2.0) that scored 102/104 on XBOW using a planner-only boss agent, 16 isolated specialists with fresh memory per task, and a Kali Linux Docker sandbox. Use strictly on systems you own or have permission to test.",
+    meta: "github.com/BitterSecurity/Decepticon · Apache-2.0",
+    url: "https://github.com/BitterSecurity/Decepticon",
+    ctaLabel: "Open GitHub Repo",
+  },
+  {
     id: "obscura-rust-browser",
     keyword: "OBSCURA",
     category: "tool",
