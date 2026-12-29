@@ -83,6 +83,22 @@ window.OMKAI_PRODUCTS = [
 // Free Resources, Playbooks, Prompts, and Repos from Reels (deduplicated)
 window.OMKAI_RESOURCES = [
   {
+    id: "obscura-rust-browser",
+    keyword: "OBSCURA",
+    category: "tool",
+    type: "link",
+    icon: "terminal",
+    badge: "New · Open Source",
+    title: "Obscura — 10x Faster Rust Browser for AI Agents",
+    description:
+      "Open-source headless browser written in Rust (Apache-2.0) that strips Chrome bloat to load pages in ~51ms vs 500ms, supports Puppeteer & Playwright over CDP (ws://127.0.0.1:9222), and inspired Cloudflare's Kitesurf browser.",
+    meta: "github.com/h4ckf0r0day/obscura · Apache-2.0",
+    url: "https://github.com/h4ckf0r0day/obscura",
+    ctaLabel: "Open Obscura GitHub",
+    secondaryUrl: "https://blog.cloudflare.com/kitesurf",
+    secondaryLabel: "Cloudflare Kitesurf Post",
+  },
+  {
     id: "claude-weekly-credit",
     keyword: "CLAUDE",
     category: "tool",
