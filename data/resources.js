@@ -961,4 +961,18 @@ Check each site's current daily limits and terms before using in production.`,
     secondaryLabel: "Model weights",
     featured: false,
   },
+  {
+    id: "grok-campus-leads",
+    keyword: "GROKBOT",
+    category: "tool",
+    type: "link",
+    icon: "sparkles",
+    badge: "Official xAI",
+    title: "Grok Campus Leads (1 Yr X Ultra + Grok Bot Free)",
+    description:
+      "Official xAI university student ambassador program: 1 full year of X Ultra (incl. Grok Bot, Grok Build & API), all-expenses-paid San Francisco kick-off trip, hackathon funding & swag. Spring 2027 closes Jan 5.",
+    meta: "grok.com · Student Program",
+    url: "https://grok.com/campus-leads",
+    featured: true,
+  },
 ];
